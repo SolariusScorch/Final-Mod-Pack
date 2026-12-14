@@ -52,7 +52,7 @@ Also, build radars to cover all continents ASAP. The Men in Black bases are part
 Finally, prepare for a longer war than usual. This can't be finished in three months of game time, and I doubt you'll manage within a year.
 
 WHAT LANGUAGES ARE SUPPORTED?
-Currently, the fully supported languages are English (British and US), Russian, Polish, Hungarian, German and Japanese. Other languages are not supported, though some have random strings translated.
+Currently, the fully supported languages are English (British and US), Russian, Polish, Hungarian, Swedish, Italian, French, German, Korean and Japanese. Other languages are not supported, though some have random strings translated.
 
 ANY FUTURE PLANS?
 I will do maintenance on the mod, and might add something new if I feel like it, but no promises - I am working on some other projects (mainly The X-Com Files, which is Final Mod Pack's younger, much bigger sibling).
