@@ -204,6 +204,9 @@ terrains:
       - name: CIVURBAN47 # tiny store by Civilian
         width: 10
         length: 10
+      - name: URBANDIO3MAP
+        width: 30
+        length: 30
       - name: URBANDIOHUGE00
         width: 30
         length: 30
